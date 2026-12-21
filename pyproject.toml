@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-ledger"
+version = "0.1.0"
+description = "Zero-dependency deterministic claim verification (SHA-256 verbatim quote-drift ledger) and scholarly source-rot watcher (PubMed/PMC retractions & polite page archival)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Sho Komiyama" }]
+keywords = ["fact-checking", "sha256", "pubmed", "reproducibility", "citation-verification", "deterministic", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KMYMsho/claim-ledger"
+Repository = "https://github.com/KMYMsho/claim-ledger"
+Issues = "https://github.com/KMYMsho/claim-ledger/issues"
+
+[project.scripts]
+claim-ledger = "claim_ledger.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
